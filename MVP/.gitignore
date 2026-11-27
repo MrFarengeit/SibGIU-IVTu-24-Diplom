@@ -1,0 +1,31 @@
+# Secrets and local configuration
+config.py
+config.local.py
+config-test.py
+.env
+.env.*
+!.env.example
+secrets.*
+*.pem
+*.key
+
+# Local user and application data
+subscriptions.db
+*.sqlite
+*.sqlite3
+users.txt
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.py[cod].*
+.venv/
+venv/
+env/
+
+# Local media / generated assets
+texts/welcome.jpg
+*.db
+test_config.py
+kmv_bot/assets/images/welcome.jpg
